@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE PINCH TEST**
+> **RUNNING EXAMPLE — THE PINCH TEST** *(illustrative scenario)*
 >
 > *A pot of white-bean soup sits at a simmer, and the cook is salting it. He works the way he was taught: not by the teaspoon but by the pinch, between thumb and two fingers, scattered across the surface and stirred under. First pinch. He tastes. Nothing — or almost nothing; the soup is still the flat, starchy, faintly sweet thing it was before. Second pinch. Taste. Still nothing he would call seasoned. Third pinch, fourth, fifth — each one vanishing into the pot, each tasting, maddeningly, like the one before. He begins to doubt the salt is doing anything at all.*
 >
@@ -27,7 +27,7 @@ Three features of this construction organize the entire chapter, and each corres
 
 ## 3.1 Weber–Fechner: Flavor's Logarithmic Ruler
 
-Begin with the pinch test, because it is the cleanest window onto the metric. The cook adds salt in equal increments and perceives nothing, nothing, nothing, then everything. This is not a quirk of salt or of soup. It is the oldest quantitative law in all of perceptual science.
+Begin with the pinch test, because it is the cleanest window onto the metric. In the illustrative scenario the cook adds salt in equal increments and perceives nothing, nothing, nothing, then everything. This is not a quirk of salt or of soup. It is the oldest quantitative law in all of perceptual science.
 
 **[Empirical.]** In the 1830s Ernst Weber observed that the smallest detectable change in a stimulus — the *just-noticeable difference*, or JND — is not a fixed amount but a fixed *fraction* of the current stimulus. To notice that a weight has gotten heavier, you must add roughly a constant percentage of what is already there; to a 100-gram weight you must add about 3 grams, but to a 200-gram weight you must add about 6. Gustav Fechner, in 1860, integrated Weber's fractional law into its famous consequence: perceived intensity grows as the *logarithm* of physical intensity,
 $$ P = k \log\!\left(\frac{C}{C_0}\right), $$

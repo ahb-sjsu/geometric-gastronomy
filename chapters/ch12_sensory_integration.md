@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE RED-DYED WHITE WINE**
+> **RUNNING EXAMPLE — THE RED-DYED WHITE WINE** *(a retelling of the published study that Section 12.4 cites, Morrot, Brochet and Dubourdieu, 2001)*
 >
 > *In 2001, in a laboratory at the Faculty of Oenology in Bordeaux, the doctoral student Frédéric Brochet handed fifty-four tasters a glass of white wine and asked them to describe its aroma in their own words. A few days later he handed the same panel another glass — the very same white wine, now dyed red with an odorless, tasteless anthocyanin food coloring. The tasters were not novices; they were students of oenology, trained to put language to what the nose and tongue report.*
 >

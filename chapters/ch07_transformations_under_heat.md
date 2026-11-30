@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE SEAR**
+> **RUNNING EXAMPLE — THE SEAR** *(illustrative scenario)*
 >
 > *The cast-iron pan has been on the burner for four minutes and is past smoking. The cook lays the steak down — a thick ribeye, blotted bone-dry with paper towels, salted an hour ago — and it screams. For the first thirty seconds nothing visible happens. The meat sits grey and weeping, water beading and hissing off the surface, and a cook who has never done this before panics here: it looks like failure, like the boiled-grey horror of a steak poached in its own juices.*
 >

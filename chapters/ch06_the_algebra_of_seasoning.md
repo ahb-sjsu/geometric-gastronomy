@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — MARCUS AND THE OVER-RICH BRAISE**
+> **RUNNING EXAMPLE — MARCUS AND THE OVER-RICH BRAISE** *(illustrative scenario)*
 >
 > *Marcus, who runs the wood stove at a small bistro and has cooked the same short-rib braise four nights a week for three years, lifts the lid on tonight's batch and knows before tasting that something is off. The pot smells gorgeous — deep, roasted, winey — but the spoon tells a different story. The braise is too rich. Some combination of a fattier cut, a longer reduction, and a heavier hand with the butter mount has pushed it into a region cooks know and dread: not bland, the opposite of bland, but cloying. Every component is loud and they have all collapsed into one another, a single saturated chord of brown. It coats the tongue and stays there. There is plenty of flavor; the problem is that the flavor has nowhere to go.*
 >

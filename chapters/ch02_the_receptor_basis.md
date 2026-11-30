@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE CILANTRO DIVIDE**
+> **RUNNING EXAMPLE — THE CILANTRO DIVIDE** *(illustrative scenario)*
 >
 > *Two friends sit at the same table in a Oaxaca market stall, sharing one plate of tacos al pastor. The same cilantro is chopped over both. Priya leans in: bright, green, citrus-and-pepper, the herb lifting the pork and pineapple into something whole. Across the table, Daniel takes one bite and sets his fork down. To him the same leaves taste of dish soap — a sharp, waxy, vaguely chemical wrongness that coats everything it touches. He is not being difficult, and he is not imagining it. He has tried, for years, to "learn" cilantro the way one learns olives or coffee. It does not take. The herb has never once tasted of anything but soap.*
 >

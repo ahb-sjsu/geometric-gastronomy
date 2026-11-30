@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — BLUMENTHAL'S CAVIAR**
+> **RUNNING EXAMPLE — BLUMENTHAL'S CAVIAR** *(illustrative scenario, built on the episode that Section 4.1 attributes to Heston Blumenthal; this volume cites no source for its details)*
 >
 > *Bray, Berkshire, around the turn of the millennium. Heston Blumenthal is standing in the kitchen of The Fat Duck with a tin of Oscietra caviar in one hand and a bar of white chocolate in the other, and by every law of received culinary wisdom this is an absurd thing to be holding. Caviar is the apex of savory: cold, briny, marine, faintly metallic. White chocolate is the apex of sweet: warm, fatty, vanillic, cloying. They occupy what any chef would call opposite corners of taste. To put them on the same spoon is the kind of thing a child does to provoke disgust.*
 >

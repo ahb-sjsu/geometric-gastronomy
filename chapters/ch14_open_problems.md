@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE COOLING ESPRESSO**
+> **RUNNING EXAMPLE — THE COOLING ESPRESSO** *(illustrative scenario)*
 >
 > *A barista pulls a single shot at 7:02 a.m. and, on a whim, decides to taste it every sixty seconds until it is cold. At the first sip — 68°C, almost too hot to hold on the tongue — the cup is all bright acidity and a sharp, almost medicinal bitterness; the aromatics scald past the retronasal passage too fast to read. At minute three, around 55°C, the bitterness has receded and a caramel sweetness she did not notice before steps forward; the body feels rounder. By minute six, near 45°C, the espresso is at its most articulate — chocolate, dried cherry, a faint floral top note all legible at once, the famous "drinkable window" that competition tasters guard jealously. By minute ten the volatile aromatics have largely fled into the room; what remains at 30°C is a flat, sour, slightly astringent liquid, recognizably the same coffee and yet, by any honest account, a different flavor.*
 >

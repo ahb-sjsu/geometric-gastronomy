@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — SUBSTITUTION NIGHT**
+> **RUNNING EXAMPLE — SUBSTITUTION NIGHT** *(illustrative scenario)*
 >
 > *Marcus has guests in an hour and is whisking the vinaigrette he makes for every dinner party: good olive oil, a spoon of mustard, a little honey, and the sharp squeeze of lime that he has decided, over years, is the thing that makes his dressing his. He has the oil, the mustard, the honey. He reaches for a lime and finds — nothing. The limes are gone. There is one tired lemon on the windowsill, and behind it, in the cupboard, a bottle of distilled white vinegar.*
 >

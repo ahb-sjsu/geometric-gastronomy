@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE NEAREST PLANT POINT**
+> **RUNNING EXAMPLE — THE NEAREST PLANT POINT** *(illustrative scenario)*
 >
 > *Dev Anand has a beaker of beef on his bench. Not beef — a vial of the headspace above a seared ribeye, captured an hour ago and run through the gas chromatograph in the next room, now reduced to a printout: two hundred and forty volatile compounds with their concentrations, and beneath it the sensory panel's scores on thirty descriptors. This is the target. Somewhere in front of Dev, in the rows of amber bottles that line his workstation at a flavor house in Cincinnati, is the closest plant-derived approximation to it that exists — he just has not built it yet.*
 >

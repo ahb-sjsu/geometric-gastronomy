@@ -5,7 +5,7 @@
 
 ---
 
-> **RUNNING EXAMPLE — THE LINE COOK'S IMPOSSIBLE SEARCH**
+> **RUNNING EXAMPLE — THE LINE COOK'S IMPOSSIBLE SEARCH** *(illustrative scenario. The running example that opens each chapter is a worked example: its people and outcomes are invented unless the chapter cites a source, and it illustrates the chapter's claims without being evidence for them.)*
 >
 > *It is 7:40 p.m. and the tasting menu is one dish short. The chef hands her line cook a bowl of roasted parsnip purée and says: "It's flat. Fix it." The cook tastes. The chef is right — it is flat. But flat in which direction? There are perhaps forty open containers within arm's reach: three vinegars, brown butter, miso, lime, smoked salt, toasted hazelnuts, a jus, sherry, maple, fish sauce, a dozen herbs. Naïvely, the cook faces a combinatorial wall: even choosing three additions from forty, in some order and proportion, is tens of thousands of possibilities, and there is no time to try them.*
 >
